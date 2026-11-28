@@ -1,7 +1,7 @@
 # K-CONTEXT | Global Context Lifecycle Protocol
 
-**Version:** 1.5.0  
-**Date:** 2026-11-08  
+**Version:** 1.6.0  
+**Date:** 2026-11-28  
 **Status:** Approved; published protocol (global bootstrap deployment pending)  
 **Scope:** All ChatGPT conversations, including standalone chats and chats within any ChatGPT Project.
 
@@ -161,6 +161,10 @@ When clicked, execute the existing authorized K-CONTEXT save/checkpoint process 
 
 This safeguard applies where the assistant has relevant instructions and can observe the conversation context. It cannot guarantee warning before automatic compaction, since no precise context-consumption telemetry or background per-turn hook is exposed to ordinary chats. Do not invent a percentage or silently downgrade the single-click action into a draft-only response.
 
+### Incremental preservation and verification (2026-11-28)
+
+On the first invocation of this protocol in any chat, activate incremental capture for its authorized scope for the remainder of that chat, unless the user pauses or narrows it. After each substantive exchange or completed work unit, while source content is accessible, save an append-only, uniquely identified Markdown/JSON increment in the authorized private topic folder; preserve exact user questions and assistant content where accessible, decisions, evidence, provenance, and unresolved issues. Save accessible visual sources/assets alongside the increment, label reconstructions and missing originals, and never claim exact rendering without validation. Verify each write by readback and report failures promptly; retry idempotently without overwriting unrelated records. Skip trivial exchanges and minimize sensitive information. Incremental working records are not approved publications or formal checkpoints; consolidate them through existing checkpoint/index/Evernote rules when a formal checkpoint is created. Do not defer capture until context compaction. This applies to protocol-managed extended memory, not native ChatGPT Memory settings or background hooks. If access fails, report the gap and preserve portable artifacts when feasible.
+
 ## 8. Reload, Diff, and Resume
 
 For `savec -reload` and `savec -resume`:
@@ -245,3 +249,5 @@ Changes affecting command semantics, repository destinations, security, approval
 - **2026-11-08 — v1.3.0:** Approved proactive context-preservation warning when estimated usage is near or over 85%, with exactly one click to run `savec -checkpoint` and no intermediate approval.
 - **2026-11-08 — v1.4.0:** Approved no-project standalone source folder, automatically derived topics/subtopics/titles across project and standalone records, and Evernote project-only hierarchical CONTEXT REGISTER under its new title.
 - **2026-11-08 — v1.5.0:** Approved the Evernote register's three H1 directory roots (projects, no-project, topics) and relocating the Olivia birthday seating record under projects/20-home.
+
+- **2026-11-28 — v1.6.0:** User-authorized incremental capture and readback on first invocation, including protocol-managed memory and visual provenance.

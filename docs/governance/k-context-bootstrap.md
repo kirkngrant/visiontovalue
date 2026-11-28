@@ -1,7 +1,7 @@
 # K-CONTEXT | Global Bootstrap
 
-**Version:** 1.0.0  
-**Date:** 2026-10-31  
+**Version:** 1.1.0  
+**Date:** 2026-11-28  
 **Status:** Approved and published (global instruction installation pending)  
 **Scope:** All ChatGPT conversations and projects
 
@@ -13,7 +13,7 @@ The bootstrap loads the canonical protocol and establishes the operating context
 
 ## 2. Canonical References
 
-**Operating protocol (v1.1.0):**
+**Operating protocol (current live version):**
 
 https://github.com/kirkngrant/visiontovalue/blob/main/docs/governance/k-context-project-protocol.md
 
@@ -38,6 +38,8 @@ On the first `savec` invocation in a conversation:
 5. Retrieve existing authoritative context when needed.
 6. Execute the requested operation using authorized tools.
 7. Verify any writes and report the actual outcome.
+
+Activate the canonical incremental preservation and verification rule on first invocation, including subsequent substantive turns within authorized scope.
 
 For subsequent `savec` commands in the same conversation, reuse the loaded protocol unless a refresh is necessary.
 
@@ -79,3 +81,5 @@ Follow applicable ChatGPT instructions and explicit user authorization. Identify
 ## 8. Change Log
 
 - **2026-10-31 — v1.0.0:** Approved global bootstrap aligned with K-CONTEXT Protocol v1.1.0.
+
+- **2026-11-28 — v1.1.0:** Activate incremental capture on first invocation; remove stale canonical version pin.

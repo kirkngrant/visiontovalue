@@ -1,7 +1,7 @@
 # K-DOCE | Document Creation, Editing & Metadata Governance Protocol
 
-**Version:** 1.0.0  
-**Date:** 2026-10-31  
+**Version:** 1.1.0  
+**Date:** 2026-11-28  
 **Status:** Approved and published  
 **Scope:** All ChatGPT conversations and projects
 
@@ -16,6 +16,12 @@ The user controls substantive content and approval decisions. ChatGPT manages do
 Apply automatically whenever a document is created, retrieved for editing, revised, reviewed, approved, or prepared for publication.
 
 No special command is required.
+
+### Incremental preservation and verification (2026-11-28)
+
+On the first invocation of this protocol in any chat, activate incremental capture for its authorized scope for the remainder of that chat, unless the user pauses or narrows it. After each substantive exchange or completed work unit, while source content is accessible, save an append-only, uniquely identified Markdown/JSON increment in the authorized private topic folder; preserve exact user questions and assistant content where accessible, decisions, evidence, provenance, and unresolved issues. Save accessible visual sources/assets alongside the increment, label reconstructions and missing originals, and never claim exact rendering without validation. Verify each write by readback and report failures promptly; retry idempotently without overwriting unrelated records. Skip trivial exchanges and minimize sensitive information. Incremental working records are not approved publications or formal checkpoints; consolidate them through existing checkpoint/index/Evernote rules when a formal checkpoint is created. Do not defer capture until context compaction. This applies to protocol-managed extended memory, not native ChatGPT Memory settings or background hooks. If access fails, report the gap and preserve portable artifacts when feasible.
+
+Draft increments remain private working records; existing approval and publication requirements remain unchanged.
 
 ## 3. Editable Document Requirement
 
@@ -92,3 +98,5 @@ For documents without formal metadata, add only fields appropriate to the docume
 ## 10. Change Log
 
 - **2026-10-31 — v1.0.0:** Approved initial K-DOCE protocol, including mandatory editable document review, automatic metadata governance, and approval-controlled publication.
+
+- **2026-11-28 — v1.1.0:** Incremental private draft capture and readback; retain approval gates.
