@@ -1,7 +1,7 @@
 # K-CONTEXT | Global Context Lifecycle Protocol
 
-**Version:** 1.6.0  
-**Date:** 2026-11-28  
+**Version:** 1.7.0  
+**Date:** 2026-12-02  
 **Status:** Approved; published protocol (global bootstrap deployment pending)  
 **Scope:** All ChatGPT conversations, including standalone chats and chats within any ChatGPT Project.
 
@@ -165,6 +165,10 @@ This safeguard applies where the assistant has relevant instructions and can obs
 
 On the first invocation of this protocol in any chat, activate incremental capture for its authorized scope for the remainder of that chat, unless the user pauses or narrows it. After each substantive exchange or completed work unit, while source content is accessible, save an append-only, uniquely identified Markdown/JSON increment in the authorized private topic folder; preserve exact user questions and assistant content where accessible, decisions, evidence, provenance, and unresolved issues. Save accessible visual sources/assets alongside the increment, label reconstructions and missing originals, and never claim exact rendering without validation. Verify each write by readback and report failures promptly; retry idempotently without overwriting unrelated records. Skip trivial exchanges and minimize sensitive information. Incremental working records are not approved publications or formal checkpoints; consolidate them through existing checkpoint/index/Evernote rules when a formal checkpoint is created. Do not defer capture until context compaction. This applies to protocol-managed extended memory, not native ChatGPT Memory settings or background hooks. If access fails, report the gap and preserve portable artifacts when feasible.
 
+### Video production integration
+
+For video work, apply [K-VIDEO](k-video-protocol.md) alongside K-CONTEXT. Capture storyboard revisions, individual approved slide assets, exact scene wording, timing, approval evidence, render metadata and QA results incrementally in the authorized private project scope. Checkpoints link to verified visual/source archives; a text-only checkpoint does not establish binary archival. Preserve prior versions, label recovered artwork, and report inaccessible originals or failed uploads explicitly. Existing checkpoint/index and Evernote synchronization requirements remain in force.
+
 ## 8. Reload, Diff, and Resume
 
 For `savec -reload` and `savec -resume`:
@@ -251,3 +255,5 @@ Changes affecting command semantics, repository destinations, security, approval
 - **2026-11-08 — v1.5.0:** Approved the Evernote register's three H1 directory roots (projects, no-project, topics) and relocating the Olivia birthday seating record under projects/20-home.
 
 - **2026-11-28 — v1.6.0:** User-authorized incremental capture and readback on first invocation, including protocol-managed memory and visual provenance.
+
+- **2026-12-02 — v1.7.0:** User-authorized reciprocal integration with K-VIDEO v1.0.0; existing checkpoint semantics unchanged.
