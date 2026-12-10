@@ -1,6 +1,6 @@
 # K-DOCE | Document Creation, Editing & Metadata Governance Protocol
 
-**Version:** 1.3.0  
+**Version:** 1.4.0  
 **Date:** 2026-12-10  
 **Status:** Approved and published  
 **Scope:** All ChatGPT conversations and projects
@@ -42,6 +42,9 @@ For revisions, preserve the existing writing-block identity so the user can cont
 ### K-DOC rendering section
 Every new or revised substantive K-DOC Evernote note shall include one H1 `Rendering` section reserved for user-authored format-specific specifications (Word, PPT, PDF and others). Preserve existing specifications; if absent use an empty/reserved placeholder. Treat the section as rendering instructions, not deliverable body, unless explicitly requested. Preserve source content, metadata, and approval gates. Retrofit existing notes non-destructively on next substantive edit; bulk migration requires a separately reviewed inventory and change plan.
 
+### Reverse rendering: import existing document into K-DOC
+On user instruction to add/import a Word (.docx/.doc), PowerPoint (.pptx/.ppt), PDF, HTML, Excel (.xlsx/.xls), or Markdown (.md) file to K-DOC, retrieve the actual source, preserve original file/link and fingerprint where feasible, and create or update the uniquely matched Evernote K-DOC note. Extract substantive content into the body; separate observed formatting and transformation specifications into the single H1 Rendering section, with H2 per format. Capture page/slide/sheet dimensions, margins, typography, colors, heading/list/table styles, headers/footers, numbering, layout, masters/themes, charts, formulas, number formats, validation, links, assets, CSS/layout and Markdown conventions as applicable. Distinguish observed, inferred and unavailable specifications; never invent exact values, recover hidden content or execute embedded scripts/macros. Preserve user-authored Rendering instructions and identify conflicts. Include source filename, version, extraction date, provenance, limitations and verification. For scanned PDFs perform OCR if available and flag uncertain text; for legacy/encrypted formats report unsupported fields. Retain original binary or authorized source link; note import is not proof of faithful round-trip. Validate a rendered sample against source when requested. Multiple formats may coexist as separate H2 profiles. Register using existing K-DOC registry process; no duplicate note. Default no destructive replacement.
+ 
 ## 4. Metadata Responsibilities
 
 After substantive edits, review and update, where applicable:
@@ -111,3 +114,5 @@ For documents without formal metadata, add only fields appropriate to the docume
 - **2026-12-02 — v1.2.0:** User-authorized reciprocal integration with K-VIDEO v1.0.0; existing document approval rules unchanged.
 
 - **2026-12-10 — v1.3.0:** Rendering section standard for K-DOC Evernote notes; preserve existing specifications and review legacy migration.
+
+- **2026-12-10 — v1.4.0:** User-authorized reverse rendering/import of Word, PPT, PDF, HTML, Excel and Markdown into Evernote K-DOC.
