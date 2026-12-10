@@ -1,7 +1,7 @@
 # K-DOCE | Document Creation, Editing & Metadata Governance Protocol
 
-**Version:** 1.2.0  
-**Date:** 2026-12-02  
+**Version:** 1.3.0  
+**Date:** 2026-12-10  
 **Status:** Approved and published  
 **Scope:** All ChatGPT conversations and projects
 
@@ -38,6 +38,9 @@ For video production, apply [K-VIDEO](k-video-protocol.md) alongside K-DOCE. The
 7. If the editing interface cannot adequately represent the document, explain the limitation and offer an appropriate editable file or supported alternative.
 
 For revisions, preserve the existing writing-block identity so the user can continue editing the same document.
+
+### K-DOC rendering section
+Every new or revised substantive K-DOC Evernote note shall include one H1 `Rendering` section reserved for user-authored format-specific specifications (Word, PPT, PDF and others). Preserve existing specifications; if absent use an empty/reserved placeholder. Treat the section as rendering instructions, not deliverable body, unless explicitly requested. Preserve source content, metadata, and approval gates. Retrofit existing notes non-destructively on next substantive edit; bulk migration requires a separately reviewed inventory and change plan.
 
 ## 4. Metadata Responsibilities
 
@@ -106,3 +109,5 @@ For documents without formal metadata, add only fields appropriate to the docume
 - **2026-11-28 — v1.1.0:** Incremental private draft capture and readback; retain approval gates.
 
 - **2026-12-02 — v1.2.0:** User-authorized reciprocal integration with K-VIDEO v1.0.0; existing document approval rules unchanged.
+
+- **2026-12-10 — v1.3.0:** Rendering section standard for K-DOC Evernote notes; preserve existing specifications and review legacy migration.
