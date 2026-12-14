@@ -1,0 +1,274 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "K-DOCE Individual Rendering Profile",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "profile_id",
+    "document",
+    "format",
+    "version",
+    "status",
+    "provenance",
+    "specifications",
+    "verification"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "profile_id": {
+      "type": "string"
+    },
+    "document": {
+      "type": "object",
+      "required": [
+        "evernote_guid",
+        "evernote_url",
+        "github_index_url"
+      ],
+      "properties": {
+        "evernote_guid": {
+          "type": "string"
+        },
+        "evernote_url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "github_index_url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "title": {
+          "type": "string"
+        },
+        "kdoc_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "format": {
+      "type": "string",
+      "enum": [
+        "enml",
+        "docx",
+        "pdf",
+        "pptx",
+        "xlsx",
+        "html",
+        "md",
+        "other"
+      ]
+    },
+    "version": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "pending_review",
+        "approved",
+        "published",
+        "archived"
+      ]
+    },
+    "provenance": {
+      "type": "object",
+      "required": [
+        "source_kind",
+        "observed_at"
+      ],
+      "properties": {
+        "source_kind": {
+          "enum": [
+            "evernote_enml",
+            "source_file",
+            "user_instruction",
+            "mixed"
+          ]
+        },
+        "source_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "observed_at": {
+          "type": "string"
+        },
+        "source_hash": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "specifications": {
+      "type": "object",
+      "properties": {
+        "page_or_canvas": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "typography": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "headings_and_sections": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "lists": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "tables": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "colors": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "headers_footers": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "images_assets": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "charts": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "formulas": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "validation": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "other": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": true
+    },
+    "evernote_instruction_snapshot": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "text",
+          "evidence"
+        ],
+        "properties": {
+          "text": {
+            "type": "string"
+          },
+          "evidence": {
+            "enum": [
+              "user_instruction",
+              "observed",
+              "inferred"
+            ]
+          }
+        }
+      }
+    },
+    "verification": {
+      "type": "object",
+      "required": [
+        "github_readback",
+        "evernote_backlink",
+        "fidelity"
+      ],
+      "properties": {
+        "github_readback": {
+          "type": "boolean"
+        },
+        "evernote_backlink": {
+          "type": "boolean"
+        },
+        "fidelity": {
+          "enum": [
+            "not_tested",
+            "text_checked",
+            "render_checked"
+          ]
+        },
+        "last_verified": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "conflicts": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "change_log": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "date": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "additionalProperties": false
+}
