@@ -17,4 +17,4 @@ Evernote is the source for qualifications/content and user-authored rendering in
 - Verification is per endpoint and recorded in each profile. GitHub commit history tracks changes.
 
 **Created:** 2026-12-14.  
-**Status:** Draft, reciprocal link being verified.
+**Status:** Draft format profile; reciprocal GitHub ↔ Evernote links verified 2026-12-14. No source DOCX/PDF fidelity test performed.
