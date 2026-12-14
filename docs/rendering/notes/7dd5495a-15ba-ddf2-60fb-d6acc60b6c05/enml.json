@@ -60,12 +60,13 @@
     }
   ],
   "verification": {
-    "github_readback": false,
-    "evernote_backlink": false,
+    "github_readback": true,
+    "evernote_backlink": true,
     "fidelity": "not_tested",
-    "last_verified": null,
+    "last_verified": "2026-12-14",
     "notes": [
-      "Readback and reciprocal link verification pending initial write."
+      "GitHub profile/index fetched by readback; Evernote note Rendering H1 backlink fetched and confirmed.",
+      "Only Evernote ENML structure observed; Word/PDF/ATS fidelity not tested."
     ]
   },
   "conflicts": [],
