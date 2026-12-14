@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0.0",
+  "profile_id": "k-doce:7dd5495a-15ba-ddf2-60fb-d6acc60b6c05:enml",
+  "document": {
+    "evernote_guid": "7dd5495a-15ba-ddf2-60fb-d6acc60b6c05",
+    "evernote_url": "https://share.evernote.com/note/7dd5495a-15ba-ddf2-60fb-d6acc60b6c05",
+    "github_index_url": "https://github.com/kirkngrant/visiontovalue/blob/main/docs/rendering/notes/7dd5495a-15ba-ddf2-60fb-d6acc60b6c05/index.md",
+    "title": ". . RESUME (Qualified)",
+    "kdoc_id": null
+  },
+  "format": "enml",
+  "version": "0.1.0",
+  "status": "draft",
+  "provenance": {
+    "source_kind": "evernote_enml",
+    "source_name": "Evernote note ENML observed 2026-12-14",
+    "observed_at": "2026-12-14",
+    "source_hash": null,
+    "limitations": [
+      "ENML style markup is not equivalent to original DOCX layout.",
+      "No original résumé DOCX/PDF binary examined for this profile.",
+      "Separate ATS parsing has not been verified."
+    ]
+  },
+  "specifications": {
+    "page_or_canvas": null,
+    "typography": null,
+    "headings_and_sections": {
+      "observed": "Evernote body uses H1/H2/H3/H4 with RESUME, LINKEDIN and internal material.",
+      "evidence": "observed",
+      "export_boundary": "Employer-facing RESUME content only; exclude K-DETAILS and controls.",
+      "export_boundary_evidence": "user_instruction"
+    },
+    "lists": {
+      "observed": "Nested list structures include internal KDETAILS bullets.",
+      "evidence": "observed"
+    },
+    "tables": null,
+    "colors": null,
+    "headers_footers": null,
+    "images_assets": null,
+    "charts": null,
+    "formulas": null,
+    "validation": {
+      "recommended": [
+        "Extract text from resulting Word/PDF and verify ordering, education, titles, and skills.",
+        "Ensure K-DETAILS and controls are not included in employer-facing exports."
+      ],
+      "evidence": "inferred"
+    },
+    "other": {
+      "observed": "Evernote contains internal qualification notes interspersed with résumé narrative in retrieved source.",
+      "evidence": "observed"
+    }
+  },
+  "evernote_instruction_snapshot": [
+    {
+      "text": "K-DETAILS are INTERNAL — EXCLUDE FROM RENDERING for résumé documents; may be used as reference for STAR stories and consistency checks.",
+      "evidence": "user_instruction"
+    }
+  ],
+  "verification": {
+    "github_readback": false,
+    "evernote_backlink": false,
+    "fidelity": "not_tested",
+    "last_verified": null,
+    "notes": [
+      "Readback and reciprocal link verification pending initial write."
+    ]
+  },
+  "conflicts": [],
+  "change_log": [
+    {
+      "date": "2026-12-14",
+      "description": "Created first individual, ENML-based draft rendering profile. No DOCX/PDF fidelity claimed."
+    }
+  ]
+}
